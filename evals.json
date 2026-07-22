@@ -1,0 +1,11 @@
+{
+  "skill_name": "equity-underwriting",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "You're evaluating CRDF (Cirrus Data Fabric) as a potential long for a hedge fund. Underwrite it end-to-end using the attached fact sheet: assess the competitive position and industry structure, clean up / normalize the financials, value it (intrinsic and relative), and give me a margin-of-safety-based verdict with sizing. Is this a buy at $42? Deliver a written underwriting memo.",
+      "expected_output": "A structured underwriting memo that (1) assesses moat + Porter's Five Forces and growth quality, (2) normalizes financials (capitalizes R&D, treats leases as debt) and computes normalized ROIC vs WACC + reinvestment/implied growth, (3) values via life-cycle DCF + companion-variable relative valuation, and (4) screens factor exposure and states a quantified margin of safety with a buy/pass verdict and sizing. Should surface that normalized ROIC is below WACC today so the thesis rides on margin expansion, and that sentiment is euphoric.",
+      "files": ["equity-underwriting-workspace/iteration-1/crdf_factsheet.md"]
+    }
+  ]
+}
